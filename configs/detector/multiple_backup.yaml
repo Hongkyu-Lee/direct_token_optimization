@@ -1,0 +1,18 @@
+type: multiple
+k: 0.3
+select: "k"
+detectors:
+  - type: reference
+    k: 0.3
+  - type: delta
+    k: 0.3
+    perturb_token: "#"
+    suffix_size: 0.25
+    batch_size: 8
+  - type: snapkv
+    suffix_size: 0.1
+    kernel_size: 5
+    pooling: "avgpool"
+    k: 0.3
+
+

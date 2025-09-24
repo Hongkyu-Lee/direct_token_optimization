@@ -1,0 +1,7 @@
+defaults:
+  - train@finetune: muse_news
+  - train@unlearn: muse_news
+  - eval@evaluate: muse
+
+unlearn:
+  task_type: unlearn

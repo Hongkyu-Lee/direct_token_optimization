@@ -1,0 +1,10 @@
+task_type: finetune
+subset: ${data.subset}
+split: train
+max_seq_length: 512
+max_generation_length: 128
+max_generation_new_tokens: 100
+use_masked_loss: False
+dataset_name: tofu
+question_key: question
+answer_key: answer

@@ -1,0 +1,9 @@
+type: default
+ul_loss_type: ce
+rt_loss_type: ce
+update_type: 0
+target_lr: 1e-4
+non_target_lr: 1e-5
+stepwise_update: True
+ascent_target: True
+update_non_target: True

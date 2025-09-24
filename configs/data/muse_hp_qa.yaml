@@ -1,0 +1,8 @@
+defaults:
+  - train@finetune: muse_hp_qa
+  - train@unlearn: muse_hp_qa
+  - eval@evaluate: muse
+
+unlearn:
+  task_type: unlearn_qa
+  steer_data_path: ./data/books/raw/polite_refusal_responses_copyright.csv

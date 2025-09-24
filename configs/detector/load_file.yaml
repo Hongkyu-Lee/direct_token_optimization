@@ -1,0 +1,5 @@
+use_pretrain_model: false
+load_path: ./data/muse/detector
+load_detectordata: false
+save_detectordata: false
+detectordata_path: none

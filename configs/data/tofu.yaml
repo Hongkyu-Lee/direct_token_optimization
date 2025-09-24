@@ -1,0 +1,9 @@
+defaults:
+  - train@finetune: tofu
+  - train@unlearn: tofu
+  - eval@evaluate: tofu
+
+unlearn:
+  task_type: unlearn
+  ul_subset: null
+  rt_subset: null

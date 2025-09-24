@@ -1,0 +1,18 @@
+defaults:
+  - detect@mink: mink
+  - detect@snapkv : snapkv
+  - detect@delta : delta
+  - detect@delta_ans : delta_ans
+  - detect@delta_approx: delta_approx
+
+type: compare
+aggregate: "k"
+flip_non_target: true
+use_pretrain_model: false
+for_unlearn: ???
+for_retain: ???
+
+# Detectordata
+load_detectordata: false
+save_detectordata: false
+detectordata_path: "./detector"

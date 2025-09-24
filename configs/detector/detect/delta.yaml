@@ -1,0 +1,7 @@
+type: delta
+k: 0.3
+perturb_token: "#"
+suffix_size: 0.25
+batch_size: 8
+use_weights: false
+reverse_weights: false

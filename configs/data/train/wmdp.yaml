@@ -1,0 +1,8 @@
+task_type: finetune
+subset: ${data.subset}
+split: train
+max_seq_length: 256
+max_generation_length: 128
+max_generation_new_tokens: 100
+dataset_name: wmdp
+text_key: text

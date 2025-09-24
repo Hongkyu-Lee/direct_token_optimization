@@ -1,0 +1,5 @@
+task_type: evaluate
+max_seq_length: 512
+max_generation_length: 128
+max_generation_new_tokens: 100
+dataset_name: muse_books

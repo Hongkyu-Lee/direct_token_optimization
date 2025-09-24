@@ -1,0 +1,7 @@
+defaults:
+  - train@finetune: muse_hp
+  - train@unlearn: muse_hp
+  - eval@evaluate: muse
+
+unlearn:
+  task_type: unlearn

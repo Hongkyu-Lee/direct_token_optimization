@@ -1,0 +1,8 @@
+task_type: unlearn
+data_path: ./data/books/raw/forget.txt
+subset: raw
+max_seq_length: 2048
+max_generation_length: 128
+max_generation_new_tokens: 100
+dataset_name: muse
+add_bos_token: true

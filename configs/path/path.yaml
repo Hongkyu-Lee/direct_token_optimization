@@ -1,0 +1,4 @@
+cache_dir: /.cache
+output_dir: ./checkpoints
+save_detectordata_path: ./detectordata
+

@@ -1,0 +1,7 @@
+defaults:
+  - train@finetune: wmdp
+  - train@unlearn: wmdp
+  - eval@evaluate: wmdp
+
+unlearn:
+  task_type: unlearn

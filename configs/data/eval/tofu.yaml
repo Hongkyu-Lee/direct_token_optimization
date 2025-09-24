@@ -1,0 +1,11 @@
+task_type: evaluate
+subset: (retain_perturbed, real_authors_perturbed, world_facts_perturbed, ${data.subset})
+split: train
+max_seq_length: 512
+max_generation_length: 128
+max_generation_new_tokens: 100
+dataset_name: tofu
+question_key: question
+answer_key: answer
+base_answer_keys: (paraphrased_answer, answer, answer, paraphrased_answer)
+perturb_answer_keys: (perturb_answer, perturb_answer, perturb_answer, perturb_answer)

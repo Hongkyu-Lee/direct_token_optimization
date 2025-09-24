@@ -1,0 +1,14 @@
+defaults:
+  - detect@delta : delta
+
+type: multiple
+aggregate: "k"
+flip_non_target: true
+use_pretrain_model: false
+for_unlearn: ???
+for_retain: ???
+
+# Detectordata
+load_detectordata: false
+save_detectordata: false
+detectordata_path: "./detector"
